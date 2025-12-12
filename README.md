@@ -31,3 +31,13 @@ Basic usage:
 
 ```bash
 python snap_palette.py my_photo.jpg --colors 8
+Dominant colors (most common → least common):
+1. #433c31  RGB(67, 60, 49)
+2. #255e1a  RGB(37, 94, 26)
+3. #e5e1da  RGB(229, 225, 218)
+...
+
+Palette image saved to: my_photo_palette.png
+![SnapPalette demo](docs/snap_palette_demo.png)
+
+
